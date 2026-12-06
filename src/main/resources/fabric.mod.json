@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "hudmod",
+  "version": "${version}",
+  "name": "HudMod",
+  "description": "HUD: вотермарк, FPS, пинг, эффекты зелий, броня и трекер ключ-карт.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.hudmod.HudModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
